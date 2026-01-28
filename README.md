@@ -175,7 +175,7 @@ Add those changes to the branch you just created using the `git add` command:
 git add Contributors.md
 ```
 
-Open entire repository.
+Open entire repository on vscode.
 ```bash
 code .
 ```
